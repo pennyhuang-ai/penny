@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>釜山之旅 - Day 1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #0077b6; --naver: #03c75a; --bg: #f0f4f8; }
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: var(--bg); margin: 0; padding: 0; display: flex; justify-content: center; }
+        .container { max-width: 500px; width: 100%; min-height: 100vh; background: white; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+        .tabs { display: flex; background: #eee; padding: 10px 5px 0; gap: 5px; }
+        .tab { flex: 1; padding: 12px 5px; text-align: center; font-size: 14px; border-radius: 10px 10px 0 0; background: #ddd; color: #777; text-decoration: none; }
+        .tab.active { background: white; color: var(--primary); font-weight: 700; }
+        .header { background: linear-gradient(135deg, var(--primary), #00b4d8); color: white; padding: 30px 20px; text-align: center; }
+        .header h1 { margin: 0; font-size: 24px; }
+        .timeline { padding: 30px 20px; position: relative; }
+        .timeline::before { content: ''; position: absolute; left: 35px; top: 0; height: 100%; width: 2px; background: #f0f0f0; }
+        .item { position: relative; margin-bottom: 35px; padding-left: 50px; }
+        .icon-box { position: absolute; left: 0; width: 40px; height: 40px; background: white; border: 2px solid var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1; color: var(--primary); }
+        .time { font-weight: 700; color: var(--primary); font-size: 14px; margin-bottom: 5px; display: block; }
+        .content h3 { margin: 0; font-size: 18px; color: #222; }
+        .content p { margin: 5px 0 10px; font-size: 14px; color: #666; line-height: 1.5; }
+        .map-group { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+        .btn-map { display: inline-flex; align-items: center; gap: 5px; padding: 8px 12px; border-radius: 8px; text-decoration: none; font-size: 12px; font-weight: 700; border: 1px solid #ddd; }
+        .btn-google { background: #eefbff; color: #0077b6; border-color: #cceeff; }
+        .btn-naver { background: #f0fff4; color: #03c75a; border-color: #cfffdc; }
+    </style>
+</head>
+<body>
+ 
+<div class="container">
+    <div class="tabs">
+        <a href="#" class="tab active">Day 1</a>
+        <a href="#" class="tab">Day 2</a>
+        <a href="#" class="tab">Day 3</a>
+        <a href="#" class="tab">Day 4</a>
+        <a href="#" class="tab">Day 5</a>
+    </div>
+ 
+    <div class="header">
+        <h1>釜山之旅 Day 1 ✈️</h1>
+        <p>2026.06.09 (週二)</p>
+    </div>
+ 
+    <div class="timeline">
+        <div class="item">
+            <div class="icon-box"><i class="fas fa-plane"></i></div>
+            <span class="time">19:55</span>
+            <div class="content">
+                <h3>抵達金海機場 (PUS)</h3>
+                <p>辦理入境、領行李。預計搭乘計程車前往松島。</p>
+            </div>
+        </div>
+ 
+        <div class="item">
+            <div class="icon-box"><i class="fas fa-hotel"></i></div>
+            <span class="time">21:25</span>
+            <div class="content">
+                <h3>飯店 Check-in</h3>
+                <p><b>Elmomento Songdo</b><br>9, Deungdae-ro, Seo-gu, Busan</p>
+                <div class="map-group">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Elmomento+Songdo" target="_blank" class="btn-map btn-google">
+                        <i class="fab fa-google"></i> Google Map
+                    </a>
+                    <a href="https://map.naver.com/v5/search/엘모멘토%20송도" target="_blank" class="btn-map btn-naver">
+                        <i class="fas fa-leaf"></i> Naver Map
+                    </a>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="item">
+            <div class="icon-box"><i class="fas fa-utensils"></i></div>
+            <span class="time">22:00</span>
+            <div class="content">
+                <h3>深夜晚餐：百合牛百葉</h3>
+                <p><b>백화양곱창 (百花烤牛腸)</b><br>32 Nampo-dong 6-ga, Jung-gu, Busan</p>
+                <div class="map-group">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Baekhwa+Yang-gopchang" target="_blank" class="btn-map btn-google">
+                        <i class="fab fa-google"></i> Google Map
+                    </a>
+                    <a href="https://map.naver.com/v5/search/백화양곱창" target="_blank" class="btn-map btn-naver">
+                        <i class="fas fa-leaf"></i> Naver Map
+                    </a>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="item">
+            <div class="icon-box"><i class="fas fa-moon"></i></div>
+            <span class="time">23:30</span>
+            <div class="content">
+                <h3>回飯店休息</h3>
+                <p>吃飽喝足，回松島飯店看海景休息，迎接 Day 2。</p>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+</body>
+</html>
